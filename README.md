@@ -1,8 +1,8 @@
 # 💫 About Me:
-🔭 I’m currently working in 3D feature reconstruction and 3D scene understanding<br>
-👯 I’m looking to collaborate on Vision-Language-Action(VLA) model and World-Action-Model(WAM)<br>
-🤝 I’m looking for professors' groups which align semantic and geometry space to solve real-world tasks<br>
-🌱 I’m currently learning Physical World Model
+🔭 I’m currently working on 3D-aware multimodal models and physically grounded world models. <br>
+👯 I’m looking to collaborate on Vision-Language-Action (VLA) models, world models, and embodied agents.<br>
+🤝 I’m interested in bridging semantic understanding, 3D geometry, and action for real-world interaction. <br>
+🌱 I’m currently exploring self-verifiable world models and action-relevant 3D representations.
 
 
 ## 🌐 Socials:
