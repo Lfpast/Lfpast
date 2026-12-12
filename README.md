@@ -1,12 +1,12 @@
 # 💫 About Me:
-🔭 I’m currently working on 3D-aware multimodal models and physically grounded world models. <br>
-👯 I’m looking to collaborate on Vision-Language-Action (VLA) models, world models, and embodied agents.<br>
-🤝 I’m interested in bridging semantic understanding, 3D geometry, and action for real-world interaction. <br>
-🌱 I’m currently exploring self-verifiable world models and action-relevant 3D representations.
+🔭 I’m currently working on **ProgPhys**, where we’re building a pipeline that turns video observations into executable physics simulations.<br>
+👯 I’m looking to collaborate on **3D scene understanding and robot learning**, especially projects that use scene geometry to guide robot planning and control.<br>
+🤝 I’m interested in **object-centric 3D representations**, building on my work in **SceneDistill** on bringing explicit scene geometry into multimodal models.<br>
+🌱 I’m exploring whether **a few controlled pushes** can help a model identify individual objects in a scene and predict how they’ll move in 3D.
 
 
 ## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Lfpast) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:yjiaag@gmail.com) 
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Lfpast) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:yjiaag@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/yusheng-jia-1bb510393)
 
 # 💻 Tech Stack:
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=plastic&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=plastic&logo=gnu-bash&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white)
@@ -18,5 +18,6 @@
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![Neo4J](https://img.shields.io/badge/Neo4j-008CC1?style=plastic&logo=neo4j&logoColor=white) 
 
 # 📊 GitHub Stats:
+![](https://streak-stats.demolab.com/?user=Lfpast&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Lfpast&theme=default&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
